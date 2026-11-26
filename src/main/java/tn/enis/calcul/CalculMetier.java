@@ -9,4 +9,8 @@ public class CalculMetier {
     public double multiplication(double a, double b) {
         return a * b;
     }
+
+    public double produit(double a, double b) {
+        return a * b;
+    }
 }
